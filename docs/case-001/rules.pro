@@ -1,0 +1,4 @@
+-keep class Repro { public static void main(java.lang.String[]); }
+-keepattributes SourceFile,LineNumberTable
+-renamesourcefileattribute SourceFile
+-dontwarn **

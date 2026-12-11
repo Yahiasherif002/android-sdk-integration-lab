@@ -1,0 +1,5 @@
+tap 1: items=2 average=2850
+tap 2: items=1 average=4500
+Exception in thread "main" java.lang.ArithmeticException: / by zero
+	at io.github.yahiasherif002.sdklab.Cart.averagePriceCents(Cart.kt:16)
+	at Repro.main(Repro.java:10)

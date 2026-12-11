@@ -2,6 +2,7 @@
 <resources>
     <string name="app_name">SDK Lab</string>
     <string name="summary">Items: %1$d\nTotal: %2$s\nAverage price: %3$s</string>
+    <string name="no_average">not available</string>
     <string name="remove_item">Remove last item</string>
     <string name="sdk_on">Luciq SDK: started</string>
     <string name="sdk_off">Luciq SDK: off (no app token in local.properties)</string>

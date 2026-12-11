@@ -1,0 +1,59 @@
+# compiler: R8
+# compiler_version: 9.6.0-alpha15
+# compiler_hash: e651c0d3cd10cc3602da27678f5a3d9c77e5e03f
+# common_typos_disable
+# {"id":"com.android.tools.r8.mapping","version":"2.2"}
+# pg_map_id: b04dd2c57638e69dc85c2dccd06a8e4cb5e232661c8ffec477db75f19c15fee8
+# pg_map_hash: SHA-256 b04dd2c57638e69dc85c2dccd06a8e4cb5e232661c8ffec477db75f19c15fee8
+Repro -> Repro:
+# {"id":"sourceFile","fileName":"Repro.java"}
+    1:1:void main(java.lang.String[]):7:7 -> main
+    2:2:void io.github.yahiasherif002.sdklab.Cart.<init>(java.util.List):0:0 -> main
+    2:2:void main(java.lang.String[]):7 -> main
+    3:3:java.util.List kotlin.collections.CollectionsKt___CollectionsKt.toMutableList(java.util.Collection):1349:1349 -> main
+    3:3:void io.github.yahiasherif002.sdklab.Cart.<init>(java.util.List):6 -> main
+    3:3:void main(java.lang.String[]):7 -> main
+    4:4:java.lang.Object kotlin.collections.CollectionsKt__MutableCollectionsKt.removeLastOrNull(java.util.List):263:263 -> main
+    4:4:void io.github.yahiasherif002.sdklab.Cart.removeLast():13 -> main
+    4:4:void main(java.lang.String[]):9 -> main
+    5:5:int kotlin.collections.CollectionsKt__CollectionsKt.getLastIndex(java.util.List):237:237 -> main
+    5:5:java.lang.Object kotlin.collections.CollectionsKt__MutableCollectionsKt.removeLastOrNull(java.util.List):263 -> main
+    5:5:void io.github.yahiasherif002.sdklab.Cart.removeLast():13 -> main
+    5:5:void main(java.lang.String[]):9 -> main
+    6:6:java.lang.Object kotlin.collections.CollectionsKt__MutableCollectionsKt.removeLastOrNull(java.util.List):263:263 -> main
+    6:6:void io.github.yahiasherif002.sdklab.Cart.removeLast():13 -> main
+    6:6:void main(java.lang.String[]):9 -> main
+    7:7:void main(java.lang.String[]):10:10 -> main
+    8:8:int io.github.yahiasherif002.sdklab.Cart.getSize() -> main
+    8:8:void main(java.lang.String[]):10 -> main
+    9:9:int io.github.yahiasherif002.sdklab.Cart.getTotalCents():10:10 -> main
+    9:9:int io.github.yahiasherif002.sdklab.Cart.averagePriceCents():16 -> main
+    9:9:void main(java.lang.String[]):10 -> main
+    10:10:int io.github.yahiasherif002.sdklab.Item.getPriceCents():3:3 -> main
+    10:10:int io.github.yahiasherif002.sdklab.Cart.getTotalCents():10 -> main
+      # {"id":"com.android.tools.r8.rewriteFrame","conditions":["throws(Ljava/lang/NullPointerException;)"],"actions":["removeInnerFrames(1)"]}
+    10:10:int io.github.yahiasherif002.sdklab.Cart.averagePriceCents():16 -> main
+    10:10:void main(java.lang.String[]):10 -> main
+    11:11:int io.github.yahiasherif002.sdklab.Cart.averagePriceCents():16:16 -> main
+    11:11:void main(java.lang.String[]):10 -> main
+    12:12:void main(java.lang.String[]):10:10 -> main
+io.github.yahiasherif002.sdklab.Cart -> R8$$REMOVED$$CLASS$$0:
+# {"id":"sourceFile","fileName":"Cart.kt"}
+io.github.yahiasherif002.sdklab.Item -> a.a:
+# {"id":"sourceFile","fileName":"Cart.kt"}
+    java.lang.String name -> a
+    int priceCents -> b
+    1:1:void <init>(java.lang.String,int):3:3 -> <init>
+    1:1:boolean kotlin.jvm.internal.Intrinsics.areEqual(java.lang.Object,java.lang.Object):169:169 -> equals
+    1:1:boolean equals(java.lang.Object):0 -> equals
+    2:2:boolean equals(java.lang.Object):0:0 -> equals
+    1:1:int hashCode():0:0 -> hashCode
+    1:1:java.lang.String toString():0:0 -> toString
+kotlin.collections.CollectionsKt__CollectionsKt -> R8$$REMOVED$$CLASS$$1:
+# {"id":"sourceFile","fileName":"Collections.kt"}
+kotlin.collections.CollectionsKt__MutableCollectionsKt -> R8$$REMOVED$$CLASS$$2:
+# {"id":"sourceFile","fileName":"MutableCollections.kt"}
+kotlin.collections.CollectionsKt___CollectionsKt -> R8$$REMOVED$$CLASS$$3:
+# {"id":"sourceFile","fileName":"_Collections.kt"}
+kotlin.jvm.internal.Intrinsics -> R8$$REMOVED$$CLASS$$4:
+# {"id":"sourceFile","fileName":"Intrinsics.java"}

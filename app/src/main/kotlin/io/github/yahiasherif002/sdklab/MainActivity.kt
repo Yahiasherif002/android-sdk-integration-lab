@@ -29,7 +29,7 @@ class MainActivity : Activity() {
             R.string.summary,
             cart.size,
             money(cart.totalCents),
-            money(cart.averagePriceCents()),
+            cart.averagePriceCents()?.let(::money) ?: getString(R.string.no_average),
         )
     }
 

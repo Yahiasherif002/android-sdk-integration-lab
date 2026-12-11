@@ -1,6 +1,7 @@
 package io.github.yahiasherif002.sdklab
 
 import org.junit.Assert.assertEquals
+import org.junit.Assert.assertNull
 import org.junit.Test
 
 class CartTest {
@@ -20,5 +21,15 @@ class CartTest {
 
         assertEquals(1, cart.size)
         assertEquals(4500, cart.totalCents)
+    }
+
+    @Test
+    fun emptyCartHasNoAverage() {
+        val cart = Cart(listOf(Item("Pen", 1200)))
+
+        cart.removeLast()
+
+        assertEquals(0, cart.totalCents)
+        assertNull(cart.averagePriceCents())
     }
 }

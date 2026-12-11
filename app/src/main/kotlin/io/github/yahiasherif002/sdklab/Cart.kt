@@ -13,5 +13,5 @@ class Cart(items: List<Item>) {
         items.removeLastOrNull()
     }
 
-    fun averagePriceCents(): Int = totalCents / items.size
+    fun averagePriceCents(): Int? = if (items.isEmpty()) null else totalCents / items.size
 }
